@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard District",
+  "description": "Multiplayer 3D tactical first-person shooter with shareable 20-player room codes, intelligent AI bots, multi-level urban arena, and deep per-limb avatar customization with dynamic hitboxes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
